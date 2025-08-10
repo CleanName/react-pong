@@ -1,3 +1,7 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+/* You can add custom styles below if needed */
 :root {
   font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
   line-height: 1.5;
@@ -21,11 +25,11 @@ a {
 a:hover {
   color: #535bf2;
 }
-
+#root {
+  margin-top: 140px; /* adjust px to taste */
+}
 body {
   margin: 0;
-  display: flex;
-  place-items: center;
   min-width: 320px;
   min-height: 100vh;
 }
